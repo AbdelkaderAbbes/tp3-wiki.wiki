@@ -26,6 +26,6 @@ Wiki de gestion de projet technique, organisé en **sprints** (méthode agile Sc
 | Sarah Moulai | Télémétrie, journalisation, tests et documentation |
 
 ## Liens rapides
-- Dépôt de code : https://github.com/USER/REPO
+- Dépôt de code : https://github.com/abdelkaderabbes/tp3-wiki
 - Dernier sprint : [Sprint Backlog](Sprint-Backlog)
 - Tests : [Tests](Tests)
