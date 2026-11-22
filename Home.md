@@ -20,8 +20,8 @@ Wiki de gestion de projet technique, organisé en **sprints** (méthode agile Sc
 
 | Membre | Rôle |
 |---|---|
-| Kaouther Beghernaout| Chef de projet / Product Owner, contrôle de vol |
-| Abdelkader Abbes  | Capteurs et évitement d'obstacles |
+| Abdelkader Abbes| Chef de projet / Product Owner, contrôle de vol |
+| Kaouther Beghernaout  | Capteurs et évitement d'obstacles |
 | Ziad Mahieddine Adjal | Navigation GPS et missions |
 | Sarah Moulai | Télémétrie, journalisation, tests et documentation |
 
