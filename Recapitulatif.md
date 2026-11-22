@@ -23,7 +23,7 @@ Réalisation d'un quadricoptère autonome basé sur un Pixhawk (ArduCopter) et u
 
 ## Liens utiles
 - [Présentation](Presentation) · [Architecture](Architecture) · [Sprints](Sprints) · [Sprint Backlog](Sprint-Backlog) · [Tests](Tests) · [Veille](Veille)
-- Dépôt de code : https://github.com/USER/REPO
+- Dépôt de code : https://github.com/abdelkaderabbes/tp3-wiki
 - Contributions individuelles : [Abdelkader Abbes](Contribution-Abdelkader-Abbes), [Kaouther Beghernaout](Contribution-Kaouther-Beghernaout), [Ziad Mahieddine Adjal](Contribution-Ziad-Mahieddine-Adjal), [Sarah Moulai](Contribution-Sarah-Moulai)
 
 ## Difficultés et solutions
