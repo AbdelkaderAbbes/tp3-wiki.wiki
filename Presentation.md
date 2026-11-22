@@ -1,21 +1,31 @@
 # Présentation
 
 ## Contexte
-Conception d'un drone capable de voler de façon autonome et d'éviter des obstacles.
+Les drones autonomes sont utilisés pour l'inspection, la surveillance et la cartographie. Ce projet vise à réaliser un prototype de quadricoptère autonome basé sur des composants accessibles (Pixhawk, Raspberry Pi, capteurs bas coût), afin de maîtriser toute la chaîne : contrôle de vol, perception, navigation et supervision.
 
 ## Objectifs
-- Stabiliser le vol (contrôleur de vol).
-- Détecter et éviter les obstacles (capteurs ultrason / lidar).
-- Suivre un parcours de points GPS.
-- Transmettre la télémétrie à une station au sol.
+1. Stabiliser le vol (décollage, vol stationnaire, atterrissage).
+2. Détecter les obstacles et les éviter automatiquement.
+3. Suivre un parcours défini par des points GPS et revenir au point de départ.
+4. Transmettre la télémétrie en temps réel et enregistrer chaque vol.
 
 ## Équipe
-| Membre | Rôle |
-|---|---|
-| Kaouther Beghernaout | leader |
-| Moulai Sarah | vice leader 1 |
-| Adjal Ziad Mahieddine | vice leader 2|
-| Abdelkader ABBES | member |
 
-## Méthode
-Scrum simplifié : sprints de 2 semaines, backlog géré dans ce wiki, dépôt de code : https://github.com/AbdelkaderAbbes/tp3-wiki
+| Membre | Rôle | User Stories |
+|---|---|---|
+| Kaouther Beghernaout  | Chef de projet / Product Owner, contrôle de vol | [US-01](US-01), [US-02](US-02) |
+| Abdelkader Abbes | Capteurs et évitement d'obstacles | [US-03](US-03), [US-04](US-04) |
+| Ziad Mahieddine Adjal | Navigation GPS et missions | [US-05](US-05), [US-06](US-06) |
+| Sarah Moulai | Télémétrie, journalisation, tests, documentation | [US-07](US-07), [US-08](US-08) |
+
+## Méthode de travail
+- **Scrum simplifié :** 2 sprints de 2 semaines, un point d'équipe par semaine.
+- **Backlog :** chaque fonctionnalité est une User Story dans ce wiki ([modèle](Template-User-Story)), reliée à ses commits et à son test.
+- **Code :** dépôt GitHub, une branche par User Story, fusion après relecture par un autre membre.
+- **Tests :** d'abord en simulation (ArduPilot SITL), puis en vol réel avec filet de sécurité.
+- **Traçabilité :** historique du wiki et des commits pour chaque contribution.
+
+## Contraintes
+- Sécurité : tests de vol en zone dégagée, hélices retirées pour les tests au sol, interrupteur d'arrêt d'urgence sur la radiocommande.
+- Budget limité : composants bas coût.
+- Durée : 4 semaines.
