@@ -12,10 +12,10 @@ Conception d'un drone capable de voler de façon autonome et d'éviter des obsta
 ## Équipe
 | Membre | Rôle |
 |---|---|
-| Kaouther Beghernaout | haja w sayi |
-| Abdelkader ABBES | haja w sayi |
-| Moulai Sarah | haja w sayi |
-| Adjal Ziad Mahieddine | haja w sayi |
+| Kaouther Beghernaout | leader |
+| Moulai Sarah | vice leader 1 |
+| Adjal Ziad Mahieddine | vice leader 2|
+| Abdelkader ABBES | member |
 
 ## Méthode
 Scrum simplifié : sprints de 2 semaines, backlog géré dans ce wiki, dépôt de code : https://github.com/AbdelkaderAbbes/tp3-wiki
